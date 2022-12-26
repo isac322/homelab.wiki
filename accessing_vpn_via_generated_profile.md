@@ -5,7 +5,7 @@
 
 <details>
 <summary>profile 파일 예시</summary>
-<br>
+
 ```ini
 [Interface]
 Address = 10.222.0.195/24
@@ -32,6 +32,7 @@ AllowedIPs = 10.222.0.67/32
 Endpoint = XXXXXXXXXXXXXXXXX:51902
 PersistentKeepalive = 25
 ```
+
 </details>
 
 
